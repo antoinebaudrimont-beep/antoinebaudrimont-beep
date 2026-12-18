@@ -1,4 +1,4 @@
-# Antoine Baudrimont, PhD
+# ![Antoine Baudrimont, PhD — Science meets data](assets/banner-science-meets-data.jpg)
 
 **Data Analytics · Data Management · Scientific Computing**
 
