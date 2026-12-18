@@ -1,216 +1,111 @@
-<!--
-GitHub profile README for:
-https://github.com/antoinebaudrimont-beep
+# Antoine Baudrimont, PhD
 
-Recommended:
-1. Add a banner image as assets/banner.png
-2. Add project preview images under assets/
-3. Keep images reasonably small so the page loads quickly
--->
+**Data Analytics · Data Management · Scientific Computing**
 
-<p align="center">
-  <img src="assets/banner.png" alt="Antoine Baudrimont - Molecular Biology, Quantitative Microscopy and Image Analysis" width="100%">
-</p>
+Scientist and data analyst with a background in molecular biology, quantitative research and computational analysis.
 
-<h1 align="center">Antoine Baudrimont</h1>
+I develop reproducible analytical workflows that transform complex datasets into reliable, interpretable results. My experience spans scientific research, statistical analysis, data quality, business intelligence and relational databases.
 
-<p align="center">
-  <strong>Molecular Biology · Quantitative Microscopy · Image & Data Analysis</strong>
-</p>
+Based in Vienna, Austria.
 
-<p align="center">
-  Molecular and cell biologist working at the interface between
-  <strong>experimental biology</strong>,
-  <strong>microscopy</strong> and
-  <strong>quantitative analysis</strong>.
-</p>
+[Data analytics portfolio](#data-analytics-portfolio) · [Scientific computing](#scientific-computing-and-research-software) · [Additional software](#additional-software-projects)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Analysis-informational?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/R-Statistics-informational?logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/Fiji-ImageJ-informational" alt="Fiji ImageJ">
-  <img src="https://img.shields.io/badge/Napari-3D%20Imaging-informational" alt="Napari">
-  <img src="https://img.shields.io/badge/Cellpose-Segmentation-informational" alt="Cellpose">
-  <img src="https://img.shields.io/badge/Linux-Workflow-informational?logo=linux&logoColor=white" alt="Linux">
-</p>
+![Python](https://img.shields.io/badge/Python-4477AA?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4477AA)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4477AA?logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-CCBB44?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-CCBB44)
+![Power Query](https://img.shields.io/badge/Power%20Query-CCBB44)
+![R](https://img.shields.io/badge/R-228833?logo=r&logoColor=white)
+![Git](https://img.shields.io/badge/Git-228833?logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-228833?logo=linux&logoColor=white)
 
----
+## Data analytics portfolio
 
-## About me
+### 01 — [Microscopy Infrastructure Data Analytics](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic)
 
-I am a molecular and cell biologist with a research background in **chromosome biology, meiosis and genome integrity**.
+**Python · Data Engineering · Web Scraping · Applied AI**
 
-Alongside experimental biology, I develop reproducible computational workflows to extract quantitative information from microscopy and biological datasets.
+A reproducible pipeline for collecting, normalizing and validating heterogeneous equipment inventories using synthetic research facility websites.
 
-My work combines **Python, R, Fiji/ImageJ, Napari and machine-learning-based image segmentation** with biological experiment design and interpretation.
+- 216 unique instruments across 66 HTML pages.
+- Five metadata extraction approaches evaluated.
+- 94.3% best joint field accuracy on the synthetic benchmark.
+- 71 automated tests.
 
-My main interest is bridging the gap between:
+**[Repository](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic) · [Analytical results](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/tree/main/docs/results) · [AI benchmark](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/stage_6c_review.md)**
 
-<p align="center">
-  <strong>Microscopy</strong>
-  &nbsp;→&nbsp;
-  <strong>Segmentation</strong>
-  &nbsp;→&nbsp;
-  <strong>Quantification</strong>
-  &nbsp;→&nbsp;
-  <strong>Statistics</strong>
-  &nbsp;→&nbsp;
-  <strong>Biological interpretation</strong>
-</p>
+<a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png" alt="Five-method metadata extraction benchmark showing joint accuracy, coverage and invalid-input handling" width="460">
+</a>
 
----
+### 02 — [Retail Performance and Profitability Analysis](https://github.com/antoinebaudrimont-beep/retail-performance-analysis)
 
-## Research & analysis
+**Power BI · DAX · Business Intelligence · Management Reporting**
 
-- Quantitative fluorescence microscopy
-- Image segmentation and object-based analysis
-- Live-cell imaging and particle tracking
-- 3D image analysis and colocalization
-- Super-resolution microscopy analysis
-- Biological data processing and visualization
-- Reproducible research workflows
+An end-to-end business intelligence project investigating revenue contraction, profitability, customer retention and commercial recovery opportunities using synthetic retail data.
 
----
+- 223,974 sales order lines.
+- 135 DAX measures.
+- Five interactive management dashboards.
+- Customer segmentation and revenue forecasting.
 
-## Selected research software
+**[Repository](https://github.com/antoinebaudrimont-beep/retail-performance-analysis) · [Management report (PDF)](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/Retail_Performance_Report.pdf) · [Dashboard screenshots](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/tree/main/reports/screenshots) · [DAX measures](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/docs/DAX_MEASURES.md)**
 
-<table>
-<tr>
+<a href="https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/screenshots/01_Overview.png">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/retail-performance-analysis/main/reports/screenshots/01_Overview.png" alt="Power BI executive dashboard showing historical financial performance and revenue decomposition" width="460">
+</a>
 
-<td width="50%" valign="top">
+### 03 — [NYC Taxi Mobility Analytics](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis)
 
-### SUN-1 / DAPI overlap analysis
+**PostgreSQL · SQL · Relational Modelling · Query Optimization**
 
-<p align="center">
-  <img src="assets/sun1-dapi.png" alt="SUN-1 DAPI segmentation analysis" width="95%">
-</p>
+Large-scale urban mobility analysis investigating temporal, geographical, operational and financial patterns in NYC Yellow Taxi records.
 
-Cellpose-based Python pipeline for segmentation and quantitative analysis of DAPI overlap within SUN-1-labelled structures.
+- 41.17 million analytical records.
+- Relational star schema.
+- Advanced SQL and spatiotemporal analysis.
+- Four optimized queries with identical analytical outputs.
 
-**Python · Cellpose · Microscopy · Segmentation**
+**[Repository](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis) · [Analytical report (PDF)](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/docs/NYC_Yellow_Taxi_Mobility_2024.pdf) · [SQL queries](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/tree/main/sql) · [Query optimization](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/docs/query_optimization_final.md)**
 
-[View repository →](https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline)
+<a href="https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/figures/11a_volume_financial_contribution.png">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/main/figures/11a_volume_financial_contribution.png" alt="NYC taxi analysis comparing recorded trip volume and financial contribution" width="460">
+</a>
 
-</td>
+## Scientific computing and research software
 
-<td width="50%" valign="top">
+Computational workflows developed in the context of molecular biology, chromosome biology and quantitative microscopy research.
 
-### SUN-1 aggregate tracking
+| Project | Technologies |
+|---|---|
+| [SUN-1 / DAPI overlap analysis](https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline) | Python, Cellpose, segmentation |
+| [SUN-1 aggregate tracking](https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis) | R, particle tracking |
+| [STED synaptonemal complex spacing](https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing) | R, Gaussian fitting |
+| [3D chromosome colocalization](https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis) | Python, Napari |
+| [Diakinesis analysis pipeline](https://github.com/antoinebaudrimont-beep/diakinesis_pipeline) | Python, 3D image analysis |
+| [DDK meiotic resection analysis](https://github.com/antoinebaudrimont-beep/ddk-meiotic-resection-analysis) | Python, microscopy |
+| [DeltaVision stack projection tools](https://github.com/antoinebaudrimont-beep/dv_stack_projection_tools) | Python, Fiji/ImageJ |
 
 <p align="center">
-  <img src="assets/sun1-tracking.png" alt="SUN-1 aggregate tracking analysis" width="95%">
+  <a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline"><img src="assets/sun1-dapi.png" alt="SUN-1 DAPI segmentation analysis" width="175"></a>
+  <a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis"><img src="assets/sun1-tracking.png" alt="SUN-1 aggregate tracking analysis" width="175"></a>
+  <a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing"><img src="assets/sted-spacing.png" alt="STED synaptonemal complex spacing analysis" width="175"></a>
+  <a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis"><img src="assets/chromosome-colocalization.png" alt="3D chromosome mask colocalization analysis" width="175"></a>
 </p>
-
-R workflow for analysing live-imaging tracks of SUN-1 aggregates, including trajectories, velocity, explored area and split/fusion events.
-
-**R · Live imaging · Tracking · Quantification**
-
-[View repository →](https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis)
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### STED synaptonemal complex spacing
-
-<p align="center">
-  <img src="assets/sted-spacing.png" alt="STED synaptonemal complex spacing analysis" width="95%">
-</p>
-
-Quantitative analysis of STED microscopy intensity profiles using Gaussian peak fitting to measure synaptonemal-complex spacing.
-
-**R · STED · Gaussian fitting · Meiosis**
-
-[View repository →](https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing)
-
-</td>
-
-<td width="50%" valign="top">
-
-### 3D chromosome colocalization
-
-<p align="center">
-  <img src="assets/chromosome-colocalization.png" alt="3D chromosome mask colocalization analysis" width="95%">
-</p>
-
-Python workflow for measuring pairwise voxel overlap between segmented 3D chromosome masks.
-
-**Python · Napari · 3D imaging · Colocalization**
-
-[View repository →](https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis)
-
-</td>
-
-</tr>
-</table>
-
----
-
-## Additional research tools
-
-### DDK meiotic resection analysis
-
-Microscopy-based analysis workflows developed for studying Dbf4-dependent kinase function during meiotic DNA end resection in *Caenorhabditis elegans*.
-
-**Python · C. elegans · Meiosis · DNA repair · Microscopy**
-
-[View repository →](https://github.com/antoinebaudrimont-beep/ddk-meiotic-resection-analysis)
-
-### DeltaVision stack projection tools
-
-Fiji/ImageJ and Python utilities for preprocessing multi-channel DeltaVision microscopy stacks and generating background-subtracted TIFF projections.
-
-**Python · Fiji/ImageJ · DeltaVision · Image preprocessing**
-
-[View repository →](https://github.com/antoinebaudrimont-beep/dv_stack_projection_tools)
-
----
 
 ## Technical toolkit
 
-**Scientific computing**
+- **Data analytics and engineering:** Python, SQL, PostgreSQL, pandas, NumPy, data validation, data modelling.
+- **Business intelligence:** Power BI, Power Query M, DAX, dimensional modelling, management reporting.
+- **Scientific computing:** R, SciPy, Matplotlib, statistical analysis, Jupyter.
+- **Quantitative imaging:** Fiji/ImageJ, Napari, Cellpose, 3D image analysis, fluorescence microscopy.
+- **Reproducible workflows:** Git, GitHub, Linux, Bash, automated testing and technical documentation.
 
-`Python` · `R` · `NumPy` · `pandas` · `SciPy` · `matplotlib`
+## Additional software projects
 
-**Image analysis**
+Personal software projects involving AI-assisted development, interface design, testing and cross-platform integration.
 
-`Fiji/ImageJ` · `Napari` · `Cellpose` · `3D image analysis` · `object segmentation`
+- [mpv-radio-tray](https://github.com/antoinebaudrimont-beep/mpv-radio-tray) — Internet radio application for Linux and macOS.
+- [walite](https://github.com/antoinebaudrimont-beep/walite) — Lightweight, keyboard-driven, unofficial terminal-based WhatsApp client.
 
-**Biological imaging**
-
-`Fluorescence microscopy` · `Live imaging` · `STED` · `DeltaVision`
-
-**Environment**
-
-`Linux` · `Git` · `GitHub` · `Jupyter`
-
----
-
-## Personal software projects
-
-I work on applications that solve practical problems in everyday computer use. My contribution centres on defining interfaces and expected behaviour, directing AI-assisted implementation, and testing installation, usability, and interaction with other software.
-
-### mpv-radio-tray
-
-An internet radio player for Linux and macOS, with saved station settings, audio-output selection, and recovery from interrupted playback. It uses mpv on Linux and native audio playback on macOS. The repository documents installation, configuration, testing, and known limitations.
-
-**Project technologies:** Python · Swift · Linux · macOS
-
-[View repository →](https://github.com/antoinebaudrimont-beep/mpv-radio-tray)
-
-### walite
-
-A lightweight, keyboard-driven, unofficial WhatsApp client for Linux and macOS terminals. Features include messaging, quoted replies, persistent local chat caching, configurable themes, and desktop notifications. The repository documents installation, upgrades, and rollback procedures.
-
-**Project technologies:** Go · SQLite · Linux · macOS
-
-[View repository →](https://github.com/antoinebaudrimont-beep/walite)
----
-
-<p align="center">
-  <em>Biological questions first. Quantitative tools where they help answer them.</em>
-</p>
