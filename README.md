@@ -24,6 +24,10 @@ Based in Vienna, Austria.
 
 ### 01 — [Microscopy Infrastructure Data Analytics](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic)
 
+<a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png" alt="Five-method metadata extraction benchmark showing joint accuracy, coverage and invalid-input handling" width="460">
+</a>
+
 **Python · Data Engineering · Web Scraping · Applied AI**
 
 A reproducible pipeline for collecting, normalizing and validating heterogeneous equipment inventories using synthetic research facility websites.
@@ -35,11 +39,11 @@ A reproducible pipeline for collecting, normalizing and validating heterogeneous
 
 **[Repository](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic) · [Analytical results](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/tree/main/docs/results) · [AI benchmark](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/stage_6c_review.md)**
 
-<a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png" alt="Five-method metadata extraction benchmark showing joint accuracy, coverage and invalid-input handling" width="460">
-</a>
-
 ### 02 — [Retail Performance and Profitability Analysis](https://github.com/antoinebaudrimont-beep/retail-performance-analysis)
+
+<a href="https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/screenshots/01_Overview.png">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/retail-performance-analysis/main/reports/screenshots/01_Overview.png" alt="Power BI executive dashboard showing historical financial performance and revenue decomposition" width="460">
+</a>
 
 **Power BI · DAX · Business Intelligence · Management Reporting**
 
@@ -52,11 +56,11 @@ An end-to-end business intelligence project investigating revenue contraction, p
 
 **[Repository](https://github.com/antoinebaudrimont-beep/retail-performance-analysis) · [Management report (PDF)](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/Retail_Performance_Report.pdf) · [Dashboard screenshots](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/tree/main/reports/screenshots) · [DAX measures](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/docs/DAX_MEASURES.md)**
 
-<a href="https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/screenshots/01_Overview.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/retail-performance-analysis/main/reports/screenshots/01_Overview.png" alt="Power BI executive dashboard showing historical financial performance and revenue decomposition" width="460">
-</a>
-
 ### 03 — [NYC Taxi Mobility Analytics](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis)
+
+<a href="https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/figures/11a_volume_financial_contribution.png">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/main/figures/11a_volume_financial_contribution.png" alt="NYC taxi analysis comparing recorded trip volume and financial contribution" width="460">
+</a>
 
 **PostgreSQL · SQL · Relational Modelling · Query Optimization**
 
@@ -69,30 +73,53 @@ Large-scale urban mobility analysis investigating temporal, geographical, operat
 
 **[Repository](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis) · [Analytical report (PDF)](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/docs/NYC_Yellow_Taxi_Mobility_2024.pdf) · [SQL queries](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/tree/main/sql) · [Query optimization](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/docs/query_optimization_final.md)**
 
-<a href="https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/figures/11a_volume_financial_contribution.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/main/figures/11a_volume_financial_contribution.png" alt="NYC taxi analysis comparing recorded trip volume and financial contribution" width="460">
-</a>
-
 ## Scientific computing and research software
 
 Computational workflows developed in the context of molecular biology, chromosome biology and quantitative microscopy research.
 
-| Project | Technologies |
-|---|---|
-| [SUN-1 / DAPI overlap analysis](https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline) | Python, Cellpose, segmentation |
-| [SUN-1 aggregate tracking](https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis) | R, particle tracking |
-| [STED synaptonemal complex spacing](https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing) | R, Gaussian fitting |
-| [3D chromosome colocalization](https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis) | Python, Napari |
-| [Diakinesis analysis pipeline](https://github.com/antoinebaudrimont-beep/diakinesis_pipeline) | Python, 3D image analysis |
-| [DDK meiotic resection analysis](https://github.com/antoinebaudrimont-beep/ddk-meiotic-resection-analysis) | Python, microscopy |
-| [DeltaVision stack projection tools](https://github.com/antoinebaudrimont-beep/dv_stack_projection_tools) | Python, Fiji/ImageJ |
+### [SUN-1 / DAPI overlap analysis](https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline)
 
-<p align="center">
-  <a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline"><img src="assets/sun1-dapi.png" alt="SUN-1 DAPI segmentation analysis" width="175"></a>
-  <a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis"><img src="assets/sun1-tracking.png" alt="SUN-1 aggregate tracking analysis" width="175"></a>
-  <a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing"><img src="assets/sted-spacing.png" alt="STED synaptonemal complex spacing analysis" width="175"></a>
-  <a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis"><img src="assets/chromosome-colocalization.png" alt="3D chromosome mask colocalization analysis" width="175"></a>
-</p>
+<a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline">
+  <img src="assets/sun1-dapi.png" alt="SUN-1 DAPI segmentation analysis" width="360">
+</a>
+
+**Python, Cellpose, segmentation**
+
+### [SUN-1 aggregate tracking](https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis)
+
+<a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis">
+  <img src="assets/sun1-tracking.png" alt="SUN-1 aggregate tracking analysis" width="360">
+</a>
+
+**R, particle tracking**
+
+### [STED synaptonemal complex spacing](https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing)
+
+<a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing">
+  <img src="assets/sted-spacing.png" alt="STED synaptonemal complex spacing analysis" width="360">
+</a>
+
+**R, Gaussian fitting**
+
+### [3D chromosome colocalization](https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis)
+
+<a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis">
+  <img src="assets/chromosome-colocalization.png" alt="3D chromosome mask colocalization analysis" width="360">
+</a>
+
+**Python, Napari**
+
+### [Diakinesis analysis pipeline](https://github.com/antoinebaudrimont-beep/diakinesis_pipeline)
+
+**Python, 3D image analysis**
+
+### [DDK meiotic resection analysis](https://github.com/antoinebaudrimont-beep/ddk-meiotic-resection-analysis)
+
+**Python, microscopy**
+
+### [DeltaVision stack projection tools](https://github.com/antoinebaudrimont-beep/dv_stack_projection_tools)
+
+**Python, Fiji/ImageJ**
 
 ## Technical toolkit
 
