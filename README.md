@@ -31,7 +31,7 @@ Based in Vienna, Austria.
 ### 01 — [Microscopy Infrastructure Data Analytics](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic)
 
 <a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png" alt="Five-method metadata extraction benchmark showing joint accuracy, coverage and invalid-input handling" width="460">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png" alt="Five-method metadata extraction benchmark showing joint accuracy, coverage and invalid-input handling" width="660">
 </a>
 
 A reproducible pipeline for collecting, normalizing and validating heterogeneous equipment inventories using synthetic research facility websites.
@@ -47,7 +47,7 @@ A reproducible pipeline for collecting, normalizing and validating heterogeneous
 ### 02 — [Retail Performance and Profitability Analysis](https://github.com/antoinebaudrimont-beep/retail-performance-analysis)
 
 <a href="https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/screenshots/01_Overview.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/retail-performance-analysis/main/reports/screenshots/01_Overview.png" alt="Power BI executive dashboard showing historical financial performance and revenue decomposition" width="460">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/retail-performance-analysis/main/reports/screenshots/01_Overview.png" alt="Power BI executive dashboard showing historical financial performance and revenue decomposition" width="660">
 </a>
 
 An end-to-end business intelligence project investigating revenue contraction, profitability, customer retention and commercial recovery opportunities using synthetic retail data.
@@ -63,7 +63,7 @@ An end-to-end business intelligence project investigating revenue contraction, p
 ### 03 — [NYC Taxi Mobility Analytics](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis)
 
 <a href="https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/figures/11a_volume_financial_contribution.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/main/figures/11a_volume_financial_contribution.png" alt="NYC taxi analysis comparing recorded trip volume and financial contribution" width="460">
+  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/main/figures/11a_volume_financial_contribution.png" alt="NYC taxi analysis comparing recorded trip volume and financial contribution" width="660">
 </a>
 
 Large-scale urban mobility analysis investigating temporal, geographical, operational and financial patterns in NYC Yellow Taxi records.
@@ -84,13 +84,13 @@ Computational workflows developed in the context of molecular biology, chromosom
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline">SUN-1 / DAPI overlap analysis</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline"><img src="assets/sun1-dapi.png" alt="SUN-1 and DAPI segmentation and overlap analysis" width="240"></a>
+      <a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline"><img src="assets/sun1-dapi.png" alt="SUN-1 and DAPI segmentation and overlap analysis" width="340"></a>
       <p>Segments SUN-1 and DAPI images with Cellpose and quantifies DAPI overlap and object morphology.</p>
       <p><strong>Python · Cellpose · Segmentation</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis">SUN-1 aggregate tracking</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis"><img src="assets/sun1-tracking.png" alt="SUN-1 aggregate trajectories and tracking analysis" width="240"></a>
+      <a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis"><img src="assets/sun1-tracking.png" alt="SUN-1 aggregate trajectories and tracking analysis" width="340"></a>
       <p>Measures SUN-1 aggregate trajectories, speed and explored area from time-lapse tracking data.</p>
       <p><strong>R · ImageJ · Tracking</strong></p>
     </td>
@@ -98,13 +98,13 @@ Computational workflows developed in the context of molecular biology, chromosom
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing">STED synaptonemal complex spacing</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing"><img src="assets/sted-spacing.png" alt="STED intensity profiles and synaptonemal complex spacing" width="240"></a>
+      <a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing"><img src="assets/sted-spacing.png" alt="STED intensity profiles and synaptonemal complex spacing" width="340"></a>
       <p>Fits Gaussian peaks to STED intensity profiles to measure synaptonemal complex spacing.</p>
       <p><strong>R · STED · Gaussian fitting</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis">3D chromosome colocalization</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis"><img src="assets/chromosome-colocalization.png" alt="Three-dimensional chromosome mask colocalization" width="240"></a>
+      <a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis"><img src="assets/chromosome-colocalization.png" alt="Three-dimensional chromosome mask colocalization" width="340"></a>
       <p>Quantifies pairwise voxel overlap between manually segmented 3D chromosome masks.</p>
       <p><strong>Python · Napari · Colocalization</strong></p>
     </td>
