@@ -3,7 +3,7 @@
 **Data Analytics · Data Management · Scientific Computing**
 
 <p align="center">
-  <img src="assets/banner-science-meets-data-transparent.webp" alt="Science meets data: cellular microscopy motifs transition into a structured data matrix and network." width="680">
+  <img src="assets/banner-science-meets-data-transparent.webp" alt="Science meets data: cellular microscopy motifs transition into a structured data matrix and network." width="780">
 </p>
 
 **[SQL report (PDF)](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/docs/NYC_Yellow_Taxi_Mobility_2024.pdf) · [Power BI report (PDF)](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/Retail_Performance_Report.pdf) · [Python benchmark](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/stage_6c_review.md)**
