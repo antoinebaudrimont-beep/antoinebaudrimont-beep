@@ -1,6 +1,10 @@
-# ![Antoine Baudrimont, PhD — Science meets data](assets/banner-science-meets-data.jpg)
+# Antoine Baudrimont, PhD
 
 **Data Analytics · Data Management · Scientific Computing**
+
+<p align="center">
+  <img src="assets/banner-science-meets-data-transparent.webp" alt="Science meets data: cellular microscopy motifs transition into a structured data matrix and network." width="680">
+</p>
 
 **[SQL report (PDF)](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/docs/NYC_Yellow_Taxi_Mobility_2024.pdf) · [Power BI report (PDF)](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/Retail_Performance_Report.pdf) · [Python benchmark](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/stage_6c_review.md)**
 
@@ -76,49 +80,55 @@ Large-scale urban mobility analysis investigating temporal, geographical, operat
 
 Computational workflows developed in the context of molecular biology, chromosome biology and quantitative microscopy research.
 
-### [SUN-1 / DAPI overlap analysis](https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline)
-
-<a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline">
-  <img src="assets/sun1-dapi.png" alt="SUN-1 DAPI segmentation analysis" width="360">
-</a>
-
-**Python, Cellpose, segmentation**
-
-### [SUN-1 aggregate tracking](https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis)
-
-<a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis">
-  <img src="assets/sun1-tracking.png" alt="SUN-1 aggregate tracking analysis" width="360">
-</a>
-
-**R, particle tracking**
-
-### [STED synaptonemal complex spacing](https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing)
-
-<a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing">
-  <img src="assets/sted-spacing.png" alt="STED synaptonemal complex spacing analysis" width="360">
-</a>
-
-**R, Gaussian fitting**
-
-### [3D chromosome colocalization](https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis)
-
-<a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis">
-  <img src="assets/chromosome-colocalization.png" alt="3D chromosome mask colocalization analysis" width="360">
-</a>
-
-**Python, Napari**
-
-### [Diakinesis analysis pipeline](https://github.com/antoinebaudrimont-beep/diakinesis_pipeline)
-
-**Python, 3D image analysis**
-
-### [DDK meiotic resection analysis](https://github.com/antoinebaudrimont-beep/ddk-meiotic-resection-analysis)
-
-**Python, microscopy**
-
-### [DeltaVision stack projection tools](https://github.com/antoinebaudrimont-beep/dv_stack_projection_tools)
-
-**Python, Fiji/ImageJ**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline">SUN-1 / DAPI overlap analysis</a></h3>
+      <a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline"><img src="assets/sun1-dapi.png" alt="SUN-1 and DAPI segmentation and overlap analysis" width="240"></a>
+      <p>Segments SUN-1 and DAPI images with Cellpose and quantifies DAPI overlap and object morphology.</p>
+      <p><strong>Python · Cellpose · Segmentation</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis">SUN-1 aggregate tracking</a></h3>
+      <a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis"><img src="assets/sun1-tracking.png" alt="SUN-1 aggregate trajectories and tracking analysis" width="240"></a>
+      <p>Measures SUN-1 aggregate trajectories, speed and explored area from time-lapse tracking data.</p>
+      <p><strong>R · ImageJ · Tracking</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing">STED synaptonemal complex spacing</a></h3>
+      <a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing"><img src="assets/sted-spacing.png" alt="STED intensity profiles and synaptonemal complex spacing" width="240"></a>
+      <p>Fits Gaussian peaks to STED intensity profiles to measure synaptonemal complex spacing.</p>
+      <p><strong>R · STED · Gaussian fitting</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis">3D chromosome colocalization</a></h3>
+      <a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis"><img src="assets/chromosome-colocalization.png" alt="Three-dimensional chromosome mask colocalization" width="240"></a>
+      <p>Quantifies pairwise voxel overlap between manually segmented 3D chromosome masks.</p>
+      <p><strong>Python · Napari · Colocalization</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/antoinebaudrimont-beep/diakinesis_pipeline">Diakinesis analysis pipeline</a></h3>
+      <p>Measures 3D distances from DAPI-body centroids to the nearest LMN-1 border voxels in DeltaVision stacks.</p>
+      <p><strong>Python · 3D image analysis</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/antoinebaudrimont-beep/ddk-meiotic-resection-analysis">DDK meiotic resection analysis</a></h3>
+      <p>Segments DAPI-stained nuclei and quantifies paired-channel fluorescence intensity for meiotic resection research.</p>
+      <p><strong>Python · Cellpose · Microscopy</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/antoinebaudrimont-beep/dv_stack_projection_tools">DeltaVision stack projection tools</a></h3>
+      <p>Preprocesses multichannel DeltaVision stacks and exports background-subtracted TIFF maximum-intensity projections.</p>
+      <p><strong>Python · Fiji/ImageJ</strong></p>
+    </td>
+  </tr>
+</table>
 
 ## Technical toolkit
 
