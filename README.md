@@ -94,13 +94,13 @@ Computational workflows developed in the context of molecular biology, chromosom
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline">SUN-1 / DAPI overlap analysis</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline"><img src="assets/sun1-dapi.png" alt="SUN-1 and DAPI segmentation and overlap analysis" width="340"></a>
+      <p align="center"><a href="https://github.com/antoinebaudrimont-beep/sun1-dapi-overlap-analysis-pipeline"><img src="assets/sun1-dapi.png" alt="SUN-1 and DAPI segmentation and overlap analysis" width="340"></a></p>
       <p>Segments SUN-1 and DAPI images with Cellpose and quantifies DAPI overlap and object morphology.</p>
       <p><strong>Python · Cellpose · Segmentation</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis">SUN-1 aggregate tracking</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis"><img src="assets/sun1-tracking.png" alt="SUN-1 aggregate trajectories and tracking analysis" width="340"></a>
+      <p align="center"><a href="https://github.com/antoinebaudrimont-beep/sun1_aggregate_tracking_analysis"><img src="assets/sun1-tracking.png" alt="SUN-1 aggregate trajectories and tracking analysis" width="340"></a></p>
       <p>Measures SUN-1 aggregate trajectories, speed and explored area from time-lapse tracking data.</p>
       <p><strong>R · ImageJ · Tracking</strong></p>
     </td>
@@ -108,13 +108,13 @@ Computational workflows developed in the context of molecular biology, chromosom
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing">STED synaptonemal complex spacing</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing"><img src="assets/sted-spacing.png" alt="STED intensity profiles and synaptonemal complex spacing" width="340"></a>
+      <p align="center"><a href="https://github.com/antoinebaudrimont-beep/sted_synaptonemal_complex_spacing"><img src="assets/sted-spacing.png" alt="STED intensity profiles and synaptonemal complex spacing" width="340"></a></p>
       <p>Fits Gaussian peaks to STED intensity profiles to measure synaptonemal complex spacing.</p>
       <p><strong>R · STED · Gaussian fitting</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis">3D chromosome colocalization</a></h3>
-      <a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis"><img src="assets/chromosome-colocalization.png" alt="Three-dimensional chromosome mask colocalization" width="340"></a>
+      <p align="center"><a href="https://github.com/antoinebaudrimont-beep/chromosome_mask_colocalization_analysis"><img src="assets/chromosome-colocalization.png" alt="Three-dimensional chromosome mask colocalization" width="340"></a></p>
       <p>Quantifies pairwise voxel overlap between manually segmented 3D chromosome masks.</p>
       <p><strong>Python · Napari · Colocalization</strong></p>
     </td>
