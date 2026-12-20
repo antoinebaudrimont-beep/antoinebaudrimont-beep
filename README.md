@@ -6,6 +6,10 @@
   <img src="assets/banner-science-meets-data-transparent.webp" alt="Science meets data: cellular microscopy motifs transition into a structured data matrix and network." width="780">
 </p>
 
+<p align="center">
+  <strong><a href="https://antoinebaudrimont-beep.github.io/">Professional Portfolio · English · Deutsch · Français</a></strong>
+</p>
+
 **[SQL report (PDF)](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/docs/NYC_Yellow_Taxi_Mobility_2024.pdf) · [Power BI report (PDF)](https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/Retail_Performance_Report.pdf) · [Python benchmark](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/stage_6c_review.md)**
 
 Scientist and data analyst with a background in molecular biology, quantitative research and computational analysis.
@@ -30,9 +34,11 @@ Based in Vienna, Austria.
 
 ### 01 — [Microscopy Infrastructure Data Analytics](https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic)
 
-<a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png" alt="Five-method metadata extraction benchmark showing joint accuracy, coverage and invalid-input handling" width="660">
-</a>
+<p align="center">
+  <a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/blob/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png">
+    <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic/main/docs/results/stage6/comparison/figures/figure7_benchmark_comparison.png" alt="Five-method metadata extraction benchmark showing joint accuracy, coverage and invalid-input handling" width="660">
+  </a>
+</p>
 
 A reproducible pipeline for collecting, normalizing and validating heterogeneous equipment inventories using synthetic research facility websites.
 
@@ -46,9 +52,11 @@ A reproducible pipeline for collecting, normalizing and validating heterogeneous
 
 ### 02 — [Retail Performance and Profitability Analysis](https://github.com/antoinebaudrimont-beep/retail-performance-analysis)
 
-<a href="https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/screenshots/01_Overview.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/retail-performance-analysis/main/reports/screenshots/01_Overview.png" alt="Power BI executive dashboard showing historical financial performance and revenue decomposition" width="660">
-</a>
+<p align="center">
+  <a href="https://github.com/antoinebaudrimont-beep/retail-performance-analysis/blob/main/reports/screenshots/01_Overview.png">
+    <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/retail-performance-analysis/main/reports/screenshots/01_Overview.png" alt="Power BI executive dashboard showing historical financial performance and revenue decomposition" width="660">
+  </a>
+</p>
 
 An end-to-end business intelligence project investigating revenue contraction, profitability, customer retention and commercial recovery opportunities using synthetic retail data.
 
@@ -62,9 +70,11 @@ An end-to-end business intelligence project investigating revenue contraction, p
 
 ### 03 — [NYC Taxi Mobility Analytics](https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis)
 
-<a href="https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/figures/11a_volume_financial_contribution.png">
-  <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/main/figures/11a_volume_financial_contribution.png" alt="NYC taxi analysis comparing recorded trip volume and financial contribution" width="660">
-</a>
+<p align="center">
+  <a href="https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/blob/main/figures/11a_volume_financial_contribution.png">
+    <img src="https://raw.githubusercontent.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis/main/figures/11a_volume_financial_contribution.png" alt="NYC taxi analysis comparing recorded trip volume and financial contribution" width="660">
+  </a>
+</p>
 
 Large-scale urban mobility analysis investigating temporal, geographical, operational and financial patterns in NYC Yellow Taxi records.
 
